@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, #1d4ed8);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2.4rem;
+}
+
+p {
+  margin: 0 0 12px;
+  max-width: 720px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.game-shell {
+  width: min(900px, 100%);
+  background: rgba(0, 0, 0, 0.72);
+  border: 2px solid #38bdf8;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.touch-controls {
+  display: none;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.touch-btn {
+  min-width: 78px;
+  padding: 10px 12px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7dd3fc;
+}
+
+canvas {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid #38bdf8;
+  background: #000;
+}
+
+.status {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #e0f2fe;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .touch-controls {
+    display: flex;
+  }
+}
